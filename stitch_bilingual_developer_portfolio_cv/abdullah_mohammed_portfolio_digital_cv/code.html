@@ -150,8 +150,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <header class="sticky top-0 z-40 w-full border-b border-outline-variant/60 bg-surface/85 backdrop-blur-md">
       <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
         <a href="#hero" class="inline-flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md px-1">
-          <span class="w-9 h-9 rounded-md bg-primary-container text-on-primary-container border border-primary/30 flex items-center justify-center font-headline text-label-lg font-bold">ع.م</span>
-          <span class="hidden sm:inline font-headline text-title-md text-on-surface">عبد الله محمد السيد</span>
+          <span id="brand-monogram" class="w-9 h-9 rounded-md bg-primary-container text-on-primary-container border border-primary/30 flex items-center justify-center font-headline text-label-lg font-bold">ع.م</span>
+          <span id="brand-name" class="hidden sm:inline font-headline text-title-md text-on-surface">عبد الله محمد السيد</span>
         </a>
 
         <nav class="hidden lg:flex items-center gap-6" aria-label="التنقل الرئيسي">
@@ -221,7 +221,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <!-- شارة تعريفية أعلى الفيديو -->
               <div class="absolute top-3 start-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-midnight-navy/75 backdrop-blur-md border border-primary/30 text-on-surface font-label text-label-sm">
                 <span class="w-2 h-2 rounded-full bg-success animate-pulse" aria-hidden="true"></span>
-                <span>20 سنة</span>
+                <span>فيديو تعريفي</span>
               </div>
 
               <!-- أزرار تشغيل الصوت والإيقاف والتكبير -->
@@ -261,9 +261,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="mt-3 px-3 py-2 rounded-md bg-surface-container-low/90 border border-outline-variant/60 flex items-center justify-between gap-3">
               <div class="flex items-center gap-2">
                 <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">location_on</span>
-                <span class="font-label text-label-sm text-on-surface">مصر</span>
+                <span id="hero-card-location" class="font-label text-label-sm text-on-surface">مصر</span>
               </div>
-              <span class="font-label text-label-sm text-on-surface-variant">مطور ويب وذكاء اصطناعي</span>
+              <span id="hero-card-role" class="font-label text-label-sm text-on-surface-variant">مطور ويب وذكاء اصطناعي</span>
             </div>
           </div>
         </div>
@@ -273,16 +273,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-wrap items-center gap-2.5">
             <span role="status" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary-container/70 text-on-primary-container border border-primary/30 font-label text-label-sm">
               <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
-              <span>متاح للمشاريع والتعاون التقني</span>
+              <span id="hero-availability">متاح للمشاريع والتعاون التقني</span>
             </span>
             <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/80 text-on-surface border border-outline-variant font-label text-label-sm">
               <span class="material-symbols-outlined text-primary text-body-md" aria-hidden="true">badge</span>
-              <span>السن: 20 سنة</span>
+              <span id="hero-age">السن: 20 سنة</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/80 text-on-surface border border-outline-variant font-label text-label-sm">
+              <span class="material-symbols-outlined text-primary text-body-md" aria-hidden="true">school</span>
+              <span id="hero-institute">معهد الشريف</span>
             </span>
           </div>
 
           <div class="flex flex-col gap-3">
-            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+            <h1 id="hero-name" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
               عبد الله محمد السيد
             </h1>
             <div class="flex items-center gap-2 font-label text-title-md text-primary">
@@ -291,7 +295,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
 
-          <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+          <p id="hero-summary" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
             أنا عبد الله محمد السيد، مطور ويب ومهتم بمجال الذكاء الاصطناعي، أسعى إلى تطوير مهاراتي التقنية وبناء حلول رقمية مبتكرة تساعد الأفراد والشركات على تحقيق أهدافهم.
           </p>
 
@@ -309,19 +313,23 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <!-- أزرار التواصل السريع -->
           <div class="flex flex-wrap items-center gap-2.5 pt-2">
-            <a href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
+            <a id="hero-whatsapp-link" href="https://wa.me/201020817473" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
               <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
               <span>واتساب</span>
             </a>
-            <a href="mailto:abdullah.mohammed@dev.eg" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
+            <a id="hero-call-link" href="tel:+201020817473" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">call</span>
+              <span id="hero-phone-text" dir="ltr">01020817473</span>
+            </a>
+            <a id="hero-email-link" href="mailto:abdullah.mohammed@dev.eg" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
               <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
               <span>البريد الإلكتروني</span>
             </a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
+            <a id="hero-linkedin-link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
               <span class="material-symbols-outlined text-body-md" aria-hidden="true">work</span>
               <span>لينكدإن</span>
             </a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
+            <a id="hero-github-link" href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
               <span class="material-symbols-outlined text-body-md" aria-hidden="true">code</span>
               <span>جيت هب</span>
             </a>
@@ -345,13 +353,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <span class="material-symbols-outlined text-headline-md" aria-hidden="true">psychology</span>
                 <h3 class="font-headline text-title-lg text-on-surface">من أنا وما الذي أسعى إليه</h3>
               </div>
-              <p class="font-body text-body-lg text-on-surface text-pretty">
+              <p id="about-p1" class="font-body text-body-lg text-on-surface text-pretty">
                 أنا عبد الله محمد السيد، مطور ويب ومهتم بمجال الذكاء الاصطناعي، أسعى إلى تطوير مهاراتي التقنية وبناء حلول رقمية مبتكرة تساعد الأفراد والشركات على تحقيق أهدافهم.
               </p>
-              <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+              <p id="about-p2" class="font-body text-body-lg text-on-surface-variant text-pretty">
                 أهتم بتصميم وتطوير مواقع الويب، وإنشاء الأنظمة الإلكترونية، واستخدام أدوات الذكاء الاصطناعي في تطوير المشاريع وتحسين تجربة المستخدم.
               </p>
-              <p class="font-body text-body-md text-on-surface-variant text-pretty border-s-2 border-primary/60 ps-4">
+              <p id="about-p3" class="font-body text-body-md text-on-surface-variant text-pretty border-s-2 border-primary/60 ps-4">
                 أطمح إلى اكتساب المزيد من الخبرات والمشاركة في مشاريع تقنية احترافية.
               </p>
             </div>
@@ -360,7 +368,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
             <article class="p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center justify-between gap-4">
               <div class="flex flex-col gap-1">
-                <span class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary">20 سنة</span>
+                <span id="metric-age" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary">20 سنة</span>
                 <span class="font-label text-label-lg text-on-surface-variant">العمر وشغف التطوير المستمر</span>
               </div>
               <div class="w-12 h-12 rounded-lg bg-primary-container/60 text-on-primary-container flex items-center justify-center shrink-0">
@@ -380,11 +388,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <article class="sm:col-span-2 lg:col-span-1 p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center justify-between gap-4">
               <div class="flex flex-col gap-1">
-                <span class="font-headline text-title-lg text-on-surface">مصر — عمل عن بُعد</span>
+                <span id="metric-institute" class="font-headline text-title-lg text-on-surface">معهد الشريف — مصر</span>
                 <span class="font-label text-label-lg text-on-surface-variant">جاهز للمشاركة في المشاريع الاحترافية</span>
               </div>
               <div class="w-12 h-12 rounded-lg bg-surface-container-high text-primary flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">public</span>
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">school</span>
               </div>
             </article>
           </div>
@@ -460,33 +468,43 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           <!-- بطاقات التواصل المباشر -->
           <div class="lg:col-span-5 flex flex-col gap-4">
-            <a href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="p-5 rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center gap-4 hover:bg-surface-container-high/80 hover:border-primary/50 transition duration-state-change ease-state-change">
+            <a id="contact-whatsapp-link" href="https://wa.me/201020817473" target="_blank" rel="noopener noreferrer" class="p-5 rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center gap-4 hover:bg-surface-container-high/80 hover:border-primary/50 transition duration-state-change ease-state-change">
               <div class="w-11 h-11 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
               </div>
               <div class="flex flex-col">
                 <h3 class="font-headline text-title-md text-on-surface">محادثة واتساب مباشرة</h3>
-                <p class="font-body text-body-md text-on-surface-variant" dir="ltr">+20 100 000 0000</p>
+                <p id="contact-whatsapp-text" class="font-body text-body-md text-on-surface-variant" dir="ltr">01020817473</p>
               </div>
             </a>
 
-            <a href="mailto:abdullah.mohammed@dev.eg" class="p-5 rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center gap-4 hover:bg-surface-container-high/80 hover:border-primary/50 transition duration-state-change ease-state-change">
+            <a id="contact-call-link" href="tel:+201020817473" class="p-5 rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center gap-4 hover:bg-surface-container-high/80 hover:border-primary/50 transition duration-state-change ease-state-change">
+              <div class="w-11 h-11 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">call</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-headline text-title-md text-on-surface">اتصال هاتفي مباشر</h3>
+                <p id="contact-call-text" class="font-body text-body-md text-on-surface-variant" dir="ltr">01020817473</p>
+              </div>
+            </a>
+
+            <a id="contact-email-link" href="mailto:abdullah.mohammed@dev.eg" class="p-5 rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center gap-4 hover:bg-surface-container-high/80 hover:border-primary/50 transition duration-state-change ease-state-change">
               <div class="w-11 h-11 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
               </div>
               <div class="flex flex-col">
                 <h3 class="font-headline text-title-md text-on-surface">إرسال بريد إلكتروني</h3>
-                <p class="font-body text-body-md text-on-surface-variant" dir="ltr">abdullah.mohammed@dev.eg</p>
+                <p id="contact-email-text" class="font-body text-body-md text-on-surface-variant" dir="ltr">abdullah.mohammed@dev.eg</p>
               </div>
             </a>
 
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="p-5 rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center gap-4 hover:bg-surface-container-high/80 hover:border-primary/50 transition duration-state-change ease-state-change">
+            <a id="contact-linkedin-link" href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="p-5 rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center gap-4 hover:bg-surface-container-high/80 hover:border-primary/50 transition duration-state-change ease-state-change">
               <div class="w-11 h-11 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
                 <span class="material-symbols-outlined text-title-lg" aria-hidden="true">work</span>
               </div>
               <div class="flex flex-col">
                 <h3 class="font-headline text-title-md text-on-surface">الملف المهني على لينكدإن</h3>
-                <p class="font-body text-body-md text-on-surface-variant">عبد الله محمد السيد</p>
+                <p id="contact-linkedin-name" class="font-body text-body-md text-on-surface-variant">عبد الله محمد السيد</p>
               </div>
             </a>
           </div>
@@ -511,9 +529,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
             <div class="flex flex-wrap items-center justify-between gap-4">
               <p id="form-feedback" class="font-label text-label-sm text-on-surface-variant" role="status"></p>
-              <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-90 active:scale-95 transition duration-state-change">
+              <button id="contact-submit-btn" type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-90 active:scale-95 transition duration-state-change disabled:opacity-60 disabled:cursor-not-allowed">
                 <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
-                <span>إرسال الرسالة</span>
+                <span id="contact-submit-label">إرسال الرسالة</span>
               </button>
             </div>
           </form>
@@ -524,11 +542,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- تذييل الصفحة -->
     <footer class="relative z-10 border-t border-outline-variant/60 bg-surface-container-low/70 backdrop-blur-md">
       <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div class="flex items-center gap-2.5">
+        <div class="flex flex-wrap items-center gap-3">
           <span class="w-8 h-8 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center font-headline text-label-lg font-bold">ع.م</span>
-          <span class="font-body text-body-md text-on-surface-variant">© 2026 عبد الله محمد السيد — جميع الحقوق محفوظة.</span>
+          <span id="footer-copy" class="font-body text-body-md text-on-surface-variant">© 2026 عبد الله محمد السيد — جميع الحقوق محفوظة.</span>
+          <span id="firebase-status-badge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container border border-outline-variant/70 font-label text-label-sm text-on-surface-variant">
+            <span id="firebase-status-dot" class="w-2 h-2 rounded-full bg-outline" aria-hidden="true"></span>
+            <span id="firebase-status-text">جاري المزامنة...</span>
+          </span>
         </div>
-        <a href="#hero" class="inline-flex items-center gap-1.5 font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change">
+        <a href="#hero" class="inline-flex items-center gap-1.5 font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change whitespace-nowrap shrink-0">
           <span>العودة للأعلى</span>
           <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
         </a>
@@ -542,7 +564,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="flex items-start justify-between gap-4 border-b border-outline-variant/60 pb-4">
         <div class="flex flex-col gap-1">
           <h3 id="cv-modal-title" class="font-headline text-headline-md text-on-surface">السيرة الذاتية الرقمية — عبد الله محمد السيد</h3>
-          <p class="font-body text-body-md text-on-surface-variant">مطور ويب ومهتم بالذكاء الاصطناعي • السن: 20 سنة • مصر</p>
+          <p id="cv-modal-subtitle" class="font-body text-body-md text-on-surface-variant">مطور ويب ومهتم بالذكاء الاصطناعي • معهد الشريف • السن: 20 سنة</p>
         </div>
         <button id="close-cv-modal" type="button" aria-label="إغلاق النافذة" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:text-primary">
           <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
@@ -550,20 +572,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </div>
 
       <div class="flex flex-col gap-4 font-body text-body-md text-on-surface-variant">
-        <p class="text-on-surface">
+        <p id="cv-modal-bio1" class="text-on-surface">
           أنا عبد الله محمد السيد، مطور ويب ومهتم بمجال الذكاء الاصطناعي، أسعى إلى تطوير مهاراتي التقنية وبناء حلول رقمية مبتكرة تساعد الأفراد والشركات على تحقيق أهدافهم.
         </p>
-        <p>
+        <p id="cv-modal-bio2">
           أهتم بتصميم وتطوير مواقع الويب، وإنشاء الأنظمة الإلكترونية، واستخدام أدوات الذكاء الاصطناعي في تطوير المشاريع وتحسين تجربة المستخدم، وأطمح إلى اكتساب المزيد من الخبرات والمشاركة في مشاريع تقنية احترافية.
         </p>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant/60">
             <h4 class="font-headline text-title-md text-on-surface mb-1">المجالات الأساسية</h4>
-            <p class="text-label-sm text-on-surface-variant">تصميم وتطوير مواقع الويب، إنشاء الأنظمة الإلكترونية، توظيف أدوات الذكاء الاصطناعي، تحسين تجربة المستخدم</p>
+            <p id="cv-modal-stack" class="text-label-sm text-on-surface-variant">تصميم وتطوير مواقع الويب، إنشاء الأنظمة الإلكترونية، توظيف أدوات الذكاء الاصطناعي، تحسين تجربة المستخدم</p>
           </div>
           <div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant/60">
             <h4 class="font-headline text-title-md text-on-surface mb-1">البيانات الأساسية</h4>
-            <p class="text-label-sm text-on-surface-variant">العمر: 20 سنة • اللغة: العربية (اللغة الأم) • الإقامة: مصر</p>
+            <p id="cv-modal-basics" class="text-label-sm text-on-surface-variant">الدراسة: معهد الشريف • العمر: 20 سنة • الهاتف: 01020817473 • الإقامة: مصر</p>
           </div>
         </div>
       </div>
@@ -617,209 +639,316 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <script>
     // =========================================================================
-    // 1. البيانات الكاملة باللغة العربية
+    // 1. البيانات الكاملة باللغة العربية (القيم الافتراضية + مزامنة Firebase)
     // =========================================================================
-    const roles = [
-      "مطور ويب ومهتم بمجال الذكاء الاصطناعي",
-      "مصمم ومطور مواقع الويب والأنظمة الإلكترونية",
-      "توظيف أدوات الذكاء الاصطناعي لتحسين تجربة المستخدم"
-    ];
+    const defaultPortfolioData = {
+      profile: {
+        monogram: "ع.م",
+        name: "عبد الله محمد السيد",
+        headline: "مطور ويب ومهتم بالذكاء الاصطناعي",
+        shortRole: "مطور ويب وذكاء اصطناعي",
+        age: "20 سنة",
+        institute: "معهد الشريف",
+        location: "مصر",
+        availability: "متاح للمشاريع والتعاون التقني",
+        phone: "01020817473",
+        whatsappIntl: "201020817473",
+        email: "abdullah.mohammed@dev.eg",
+        linkedinUrl: "https://linkedin.com",
+        githubUrl: "https://github.com",
+        introVideoUrl: "assets/intro.mp4",
+        roles: [
+          "مطور ويب ومهتم بمجال الذكاء الاصطناعي",
+          "مصمم ومطور مواقع الويب والأنظمة الإلكترونية",
+          "توظيف أدوات الذكاء الاصطناعي لتحسين تجربة المستخدم"
+        ],
+        heroSummary: "أنا عبد الله محمد السيد، مطور ويب ومهتم بمجال الذكاء الاصطناعي، أسعى إلى تطوير مهاراتي التقنية وبناء حلول رقمية مبتكرة تساعد الأفراد والشركات على تحقيق أهدافهم.",
+        about1: "أنا عبد الله محمد السيد، مطور ويب ومهتم بمجال الذكاء الاصطناعي، أسعى إلى تطوير مهاراتي التقنية وبناء حلول رقمية مبتكرة تساعد الأفراد والشركات على تحقيق أهدافهم.",
+        about2: "أهتم بتصميم وتطوير مواقع الويب، وإنشاء الأنظمة الإلكترونية، واستخدام أدوات الذكاء الاصطناعي في تطوير المشاريع وتحسين تجربة المستخدم.",
+        about3: "أطمح إلى اكتساب المزيد من الخبرات والمشاركة في مشاريع تقنية احترافية.",
+        coreStackSummary: "تصميم وتطوير مواقع الويب، إنشاء الأنظمة الإلكترونية، توظيف أدوات الذكاء الاصطناعي، تحسين تجربة المستخدم"
+      },
+      skills: [
+        {
+          icon: "web",
+          title: "تصميم وتطوير مواقع الويب",
+          level: "مجال رئيسي",
+          items: ["تصميم الواجهات الحديثة", "مواقع متجاوبة لكل الشاشات", "تحسين تجربة المستخدم", "سرعة الأداء والتفاعل", "دعم العربية الكامل"]
+        },
+        {
+          icon: "dns",
+          title: "إنشاء الأنظمة الإلكترونية",
+          level: "متقدم",
+          items: ["لوحات التحكم الإدارية", "إدارة البيانات والطلبات", "أنظمة الشركات والأفراد", "الربط البرمجي والخوادم", "تنظيم قواعد البيانات"]
+        },
+        {
+          icon: "smart_toy",
+          title: "الذكاء الاصطناعي في المشاريع",
+          level: "اهتمام وتخصص",
+          items: ["أدوات الذكاء الاصطناعي", "المساعدات الذكية للمواقع", "أتمتة المهام الرقمية", "تحسين رحلة المستخدم", "توليد وتحليل المحتوى"]
+        },
+        {
+          icon: "build",
+          title: "منهجية العمل وجودة التنفيذ",
+          level: "أسلوب العمل",
+          items: ["كود نظيف وقابل للتطوير", "حل المشكلات البرمجية", "اختبار الواجهات والتوافق", "الالتزام بمواعيد التسليم", "التعلم المستمر"]
+        }
+      ],
+      projects: [
+        {
+          id: "ai-analytics",
+          category: "ai",
+          accent: "#38BDF8",
+          secondary: "#6366F1",
+          badge: "ذكاء اصطناعي",
+          icon: "insights",
+          title: "منصة التحليلات الذكية للأعمال",
+          summary: "لوحة تحكم إلكترونية تستعين بأدوات الذكاء الاصطناعي لتحليل البيانات وعرض التقارير الفورية بوضوح لتسهيل قرارات الشركات.",
+          details: "نظام ويب تفاعلي يجمع مؤشرات الأداء اليومية في واجهة هادئة، مع تلخيص ذكي للنتائج وتنبيهات فورية لتحسين كفاءة التشغيل.",
+          tags: ["لوحة تحكم", "ذكاء اصطناعي", "تجربة مستخدم"]
+        },
+        {
+          id: "web-system",
+          category: "web",
+          accent: "#34D399",
+          secondary: "#38BDF8",
+          badge: "أنظمة إلكترونية",
+          icon: "dashboard_customize",
+          title: "نظام إلكتروني متكامل لإدارة الخدمات",
+          summary: "منصة ويب عربية بالكامل لإدارة الطلبات والعملاء والفواتير الإلكترونية بتصميم منظم يساعد الشركات والأفراد على متابعة أعمالهم.",
+          details: "تم تصميم النظام ليجمع بين سهولة الاستخدام وسرعة الوصول للمعلومات مع دعم متكامل للأجهزة المكتبية والهواتف.",
+          tags: ["نظام إلكتروني", "تطوير ويب", "إدارة أعمال"]
+        },
+        {
+          id: "ux-assistant",
+          category: "ai",
+          accent: "#8083FF",
+          secondary: "#38BDF8",
+          badge: "مواقع وذكاء",
+          icon: "auto_awesome",
+          title: "مساعد تجربة المستخدم الذكي للمواقع",
+          summary: "أداة مساعدة تعتمد على الذكاء الاصطناعي للرد السريع على زوار المواقع وتوجيههم للخدمات المناسبة وتحسين تجربة الاستخدام.",
+          details: "يساعد هذا الحل أصحاب المواقع والمتاجر على تقليل وقت انتظار العملاء وتقديم تجربة تفاعلية ذكية على مدار الساعة.",
+          tags: ["تجربة المستخدم", "أدوات ذكية", "مواقع ويب"]
+        }
+      ],
+      experience: [
+        {
+          role: "مطور مواقع ويب وأنظمة إلكترونية",
+          org: "مشاريع مستقلة وحلول رقمية • مصر",
+          period: "2024 — الحاضر",
+          points: [
+            "تصميم وتطوير مواقع ويب عصرية وأنظمة إلكترونية تساعد الأفراد والشركات على تحقيق أهدافهم الرقمية.",
+            "استخدام أدوات الذكاء الاصطناعي في تطوير المشاريع، تسريع الإنجاز، وتحسين تجربة المستخدم."
+          ]
+        },
+        {
+          role: "تطبيقات عملية وبناء المهارات التقنية",
+          org: "تطوير ذاتي ومشاريع تدريبية",
+          period: "2023 — 2024",
+          points: [
+            "العمل على مشاريع تطبيقية لتصميم الواجهات التفاعلية وتنظيم هيكلة الأنظمة الإلكترونية.",
+            "متابعة أحدث أدوات الذكاء الاصطناعي وتوظيفها بشكل عملي داخل مشاريع الويب."
+          ]
+        }
+      ],
+      education: [
+        {
+          icon: "school",
+          title: "الدراسة في معهد الشريف",
+          issuer: "معهد الشريف • مصر • السن 20 سنة",
+          year: "مستمر"
+        },
+        {
+          icon: "code_blocks",
+          title: "تطوير مواقع الويب وبناء الأنظمة الإلكترونية",
+          issuer: "تدريب عملي ومشاريع تطبيقية",
+          year: "2024 — 2026"
+        },
+        {
+          icon: "psychology",
+          title: "توظيف أدوات الذكاء الاصطناعي وتحسين تجربة المستخدم",
+          issuer: "تعلم مستمر وتطبيق عملي",
+          year: "2025 — 2026"
+        },
+        {
+          icon: "rocket_launch",
+          title: "الهدف القادم: مشاريع تقنية احترافية",
+          issuer: "العمل ضمن فرق تطوير وتقديم حلول مبتكرة",
+          year: "الطموح"
+        }
+      ]
+    };
 
-    const skillsData = [
-      {
-        icon: "web",
-        title: "تصميم وتطوير مواقع الويب",
-        level: "مجال رئيسي",
-        items: ["تصميم الواجهات الحديثة", "مواقع متجاوبة لكل الشاشات", "تحسين تجربة المستخدم", "سرعة الأداء والتفاعل", "دعم العربية الكامل"]
-      },
-      {
-        icon: "dns",
-        title: "إنشاء الأنظمة الإلكترونية",
-        level: "متقدم",
-        items: ["لوحات التحكم الإدارية", "إدارة البيانات والطلبات", "أنظمة الشركات والأفراد", "الربط البرمجي والخوادم", "تنظيم قواعد البيانات"]
-      },
-      {
-        icon: "smart_toy",
-        title: "الذكاء الاصطناعي في المشاريع",
-        level: "اهتمام وتخصص",
-        items: ["أدوات الذكاء الاصطناعي", "المساعدات الذكية للمواقع", "أتمتة المهام الرقمية", "تحسين رحلة المستخدم", "توليد وتحليل المحتوى"]
-      },
-      {
-        icon: "build",
-        title: "منهجية العمل وجودة التنفيذ",
-        level: "أسلوب العمل",
-        items: ["كود نظيف وقابل للتطوير", "حل المشكلات البرمجية", "اختبار الواجهات والتوافق", "الالتزام بمواعيد التسليم", "التعلم المستمر"]
-      }
-    ];
+    const portfolioState = JSON.parse(JSON.stringify(defaultPortfolioData));
 
-    const projectsData = [
-      {
-        id: "ai-analytics",
-        category: "ai",
-        accent: "#38BDF8",
-        secondary: "#6366F1",
-        badge: "ذكاء اصطناعي",
-        icon: "insights",
-        title: "منصة التحليلات الذكية للأعمال",
-        summary: "لوحة تحكم إلكترونية تستعين بأدوات الذكاء الاصطناعي لتحليل البيانات وعرض التقارير الفورية بوضوح لتسهيل قرارات الشركات.",
-        details: "نظام ويب تفاعلي يجمع مؤشرات الأداء اليومية في واجهة هادئة، مع تلخيص ذكي للنتائج وتنبيهات فورية لتحسين كفاءة التشغيل.",
-        tags: ["لوحة تحكم", "ذكاء اصطناعي", "تجربة مستخدم"]
-      },
-      {
-        id: "web-system",
-        category: "web",
-        accent: "#34D399",
-        secondary: "#38BDF8",
-        badge: "أنظمة إلكترونية",
-        icon: "dashboard_customize",
-        title: "نظام إلكتروني متكامل لإدارة الخدمات",
-        summary: "منصة ويب عربية بالكامل لإدارة الطلبات والعملاء والفواتير الإلكترونية بتصميم منظم يساعد الشركات والأفراد على متابعة أعمالهم.",
-        details: "تم تصميم النظام ليجمع بين سهولة الاستخدام وسرعة الوصول للمعلومات مع دعم متكامل للأجهزة المكتبية والهواتف.",
-        tags: ["نظام إلكتروني", "تطوير ويب", "إدارة أعمال"]
-      },
-      {
-        id: "ux-assistant",
-        category: "ai",
-        accent: "#8083FF",
-        secondary: "#38BDF8",
-        badge: "مواقع وذكاء",
-        icon: "auto_awesome",
-        title: "مساعد تجربة المستخدم الذكي للمواقع",
-        summary: "أداة مساعدة تعتمد على الذكاء الاصطناعي للرد السريع على زوار المواقع وتوجيههم للخدمات المناسبة وتحسين تجربة الاستخدام.",
-        details: "يساعد هذا الحل أصحاب المواقع والمتاجر على تقليل وقت انتظار العملاء وتقديم تجربة تفاعلية ذكية على مدار الساعة.",
-        tags: ["تجربة المستخدم", "أدوات ذكية", "مواقع ويب"]
-      }
-    ];
+    function escapeHtml(str) {
+      return String(str ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
 
-    const experienceData = [
-      {
-        role: "مطور مواقع ويب وأنظمة إلكترونية",
-        org: "مشاريع مستقلة وحلول رقمية • مصر",
-        period: "2024 — الحاضر",
-        points: [
-          "تصميم وتطوير مواقع ويب عصرية وأنظمة إلكترونية تساعد الأفراد والشركات على تحقيق أهدافهم الرقمية.",
-          "استخدام أدوات الذكاء الاصطناعي في تطوير المشاريع، تسريع الإنجاز، وتحسين تجربة المستخدم."
-        ]
-      },
-      {
-        role: "تطبيقات عملية وبناء المهارات التقنية",
-        org: "تطوير ذاتي ومشاريع تدريبية",
-        period: "2023 — 2024",
-        points: [
-          "العمل على مشاريع تطبيقية لتصميم الواجهات التفاعلية وتنظيم هيكلة الأنظمة الإلكترونية.",
-          "متابعة أحدث أدوات الذكاء الاصطناعي وتوظيفها بشكل عملي داخل مشاريع الويب."
-        ]
-      }
-    ];
+    function safeHex(color, fallback) {
+      return /^#[0-9A-Fa-f]{6}$/.test(String(color || "")) ? color : fallback;
+    }
 
-    const educationData = [
-      {
-        icon: "school",
-        title: "دراسة وتخصص في علوم الحاسب والتقنية",
-        issuer: "مصر • السن 20 سنة",
-        year: "مستمر"
-      },
-      {
-        icon: "code_blocks",
-        title: "تطوير مواقع الويب وبناء الأنظمة الإلكترونية",
-        issuer: "تدريب عملي ومشاريع تطبيقية",
-        year: "2024 — 2026"
-      },
-      {
-        icon: "psychology",
-        title: "توظيف أدوات الذكاء الاصطناعي وتحسين تجربة المستخدم",
-        issuer: "تعلم مستمر وتطبيق عملي",
-        year: "2025 — 2026"
-      },
-      {
-        icon: "rocket_launch",
-        title: "الهدف القادم: مشاريع تقنية احترافية",
-        issuer: "العمل ضمن فرق تطوير وتقديم حلول مبتكرة",
-        year: "الطموح"
-      }
-    ];
+    function safeUrl(url, fallback) {
+      const val = String(url || "").trim();
+      if (/^(https?:|mailto:|tel:)/i.test(val)) return val;
+      return fallback;
+    }
 
     // =========================================================================
-    // 2. رسم البطاقات والأقسام
+    // 2. رسم البطاقات والملف الشخصي وربط الواجهة
     // =========================================================================
+    let activeProjectFilter = "all";
+    let roleIndex = 0;
+    let remoteMessageSender = null;
+    let analyticsTracker = () => {};
+
     function createProjectPreviewGraphic(proj) {
+      const accent = safeHex(proj.accent, "#38BDF8");
+      const secondary = safeHex(proj.secondary, "#6366F1");
       return `
         <div class="relative h-44 w-full overflow-hidden border-b border-outline-variant/60 bg-surface-container-low p-4 flex flex-col justify-between">
-          <div class="pointer-events-none absolute -top-10 -start-10 w-36 h-36 rounded-full blur-2xl opacity-30" style="background:${proj.accent}"></div>
-          <div class="pointer-events-none absolute -bottom-10 -end-10 w-32 h-32 rounded-full blur-2xl opacity-25" style="background:${proj.secondary}"></div>
+          <div class="pointer-events-none absolute -top-10 -start-10 w-36 h-36 rounded-full blur-2xl opacity-30" style="background:${accent}"></div>
+          <div class="pointer-events-none absolute -bottom-10 -end-10 w-32 h-32 rounded-full blur-2xl opacity-25" style="background:${secondary}"></div>
           <div class="relative z-10 flex items-center justify-between">
-            <span class="px-2.5 py-1 rounded-full bg-surface-container/90 border border-outline-variant text-on-surface font-label text-label-sm">${proj.badge}</span>
+            <span class="px-2.5 py-1 rounded-full bg-surface-container/90 border border-outline-variant text-on-surface font-label text-label-sm">${escapeHtml(proj.badge)}</span>
             <div class="flex items-center gap-1.5" aria-hidden="true">
               <span class="w-2.5 h-2.5 rounded-full bg-outline-variant"></span>
               <span class="w-2.5 h-2.5 rounded-full bg-outline-variant"></span>
-              <span class="w-2.5 h-2.5 rounded-full" style="background:${proj.accent}"></span>
+              <span class="w-2.5 h-2.5 rounded-full" style="background:${accent}"></span>
             </div>
           </div>
           <div class="relative z-10 rounded-lg bg-surface-container/75 border border-outline-variant/70 p-3 flex items-center gap-3 backdrop-blur-sm">
             <div class="w-11 h-11 rounded-md flex items-center justify-center shrink-0 border border-primary/30 bg-primary-container/60 text-on-primary-container">
-              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">${proj.icon}</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">${escapeHtml(proj.icon || "deployed_code")}</span>
             </div>
             <div class="flex-1 flex flex-col gap-1.5">
               <div class="h-2.5 w-3/4 rounded-full bg-on-surface/20"></div>
-              <div class="h-2 w-1/2 rounded-full" style="background:${proj.accent}; opacity:0.65"></div>
+              <div class="h-2 w-1/2 rounded-full" style="background:${accent}; opacity:0.65"></div>
             </div>
           </div>
         </div>
       `;
     }
 
+    function renderProfile() {
+      const p = portfolioState.profile;
+      const setText = (id, value) => {
+        const el = document.getElementById(id);
+        if (el && value !== undefined && value !== null) el.textContent = String(value);
+      };
+
+      document.title = `${p.name} — ${p.headline}`;
+      setText("brand-monogram", p.monogram);
+      setText("brand-name", p.name);
+      setText("hero-availability", p.availability);
+      setText("hero-age", `السن: ${p.age}`);
+      setText("hero-institute", p.institute);
+      setText("hero-name", p.name);
+      setText("hero-summary", p.heroSummary);
+      setText("hero-card-location", p.location);
+      setText("hero-card-role", p.shortRole);
+      setText("hero-phone-text", p.phone);
+
+      const rolesArr = Array.isArray(p.roles) && p.roles.length ? p.roles : defaultPortfolioData.profile.roles;
+      setText("dynamic-role", rolesArr[roleIndex % rolesArr.length]);
+
+      setText("about-p1", p.about1);
+      setText("about-p2", p.about2);
+      setText("about-p3", p.about3);
+      setText("metric-age", p.age);
+      setText("metric-institute", `${p.institute} — ${p.location}`);
+
+      setText("contact-whatsapp-text", p.phone);
+      setText("contact-call-text", p.phone);
+      setText("contact-email-text", p.email);
+      setText("contact-linkedin-name", p.name);
+
+      setText("cv-modal-title", `السيرة الذاتية الرقمية — ${p.name}`);
+      setText("cv-modal-subtitle", `${p.headline} • ${p.institute} • السن: ${p.age}`);
+      setText("cv-modal-bio1", p.about1);
+      setText("cv-modal-bio2", `${p.about2}، ${p.about3}`);
+      setText("cv-modal-stack", p.coreStackSummary);
+      setText("cv-modal-basics", `الدراسة: ${p.institute} • العمر: ${p.age} • الهاتف: ${p.phone} • الإقامة: ${p.location}`);
+      setText("footer-copy", `© 2026 ${p.name} — جميع الحقوق محفوظة.`);
+
+      const waUrl = safeUrl(`https://wa.me/${p.whatsappIntl}`, "https://wa.me/201020817473");
+      const telUrl = safeUrl(`tel:+${p.whatsappIntl}`, "tel:+201020817473");
+      const mailUrl = safeUrl(`mailto:${p.email}`, "mailto:abdullah.mohammed@dev.eg");
+      const liUrl = safeUrl(p.linkedinUrl, "https://linkedin.com");
+      const ghUrl = safeUrl(p.githubUrl, "https://github.com");
+
+      const setHref = (id, url) => {
+        const el = document.getElementById(id);
+        if (el) el.setAttribute("href", url);
+      };
+      setHref("hero-whatsapp-link", waUrl);
+      setHref("hero-call-link", telUrl);
+      setHref("hero-email-link", mailUrl);
+      setHref("hero-linkedin-link", liUrl);
+      setHref("hero-github-link", ghUrl);
+      setHref("contact-whatsapp-link", waUrl);
+      setHref("contact-call-link", telUrl);
+      setHref("contact-email-link", mailUrl);
+      setHref("contact-linkedin-link", liUrl);
+    }
+
     function renderSkills() {
       const container = document.getElementById("skills-grid");
-      container.innerHTML = skillsData.map(skill => `
+      container.innerHTML = portfolioState.skills.map(skill => `
         <article class="p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex flex-col gap-4">
           <header class="flex items-center justify-between gap-3">
             <div class="flex items-center gap-3">
               <div class="w-10 h-10 rounded-md bg-primary-container/60 text-on-primary-container flex items-center justify-center shrink-0">
-                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">${skill.icon}</span>
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">${escapeHtml(skill.icon || "code")}</span>
               </div>
-              <h3 class="font-headline text-title-lg text-on-surface">${skill.title}</h3>
+              <h3 class="font-headline text-title-lg text-on-surface">${escapeHtml(skill.title)}</h3>
             </div>
-            <span class="px-2.5 py-1 rounded-full bg-surface-container-high text-primary border border-primary/20 font-label text-label-sm shrink-0">${skill.level}</span>
+            <span class="px-2.5 py-1 rounded-full bg-surface-container-high text-primary border border-primary/20 font-label text-label-sm shrink-0">${escapeHtml(skill.level)}</span>
           </header>
           <div class="flex flex-wrap gap-2">
-            ${skill.items.map(item => `
-              <span class="px-3 py-1 rounded-full bg-surface-container-high/80 text-on-surface border border-outline-variant font-label text-label-sm">${item}</span>
+            ${(skill.items || []).map(item => `
+              <span class="px-3 py-1 rounded-full bg-surface-container-high/80 text-on-surface border border-outline-variant font-label text-label-sm">${escapeHtml(item)}</span>
             `).join("")}
           </div>
         </article>
       `).join("");
     }
 
-    let activeProjectFilter = "all";
-
     function renderProjects() {
       const container = document.getElementById("projects-grid");
       const filtered = activeProjectFilter === "all"
-        ? projectsData
-        : projectsData.filter(p => p.category === activeProjectFilter);
+        ? portfolioState.projects
+        : portfolioState.projects.filter(p => p.category === activeProjectFilter);
 
       container.innerHTML = filtered.map(proj => `
         <article class="rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 overflow-hidden flex flex-col justify-between transition duration-card-lift ease-card-lift hover:-translate-y-1 hover:border-primary/40">
           <div class="flex flex-col">
             ${createProjectPreviewGraphic(proj)}
             <div class="p-6 flex flex-col gap-3">
-              <h3 class="font-headline text-title-lg text-on-surface">${proj.title}</h3>
-              <p class="font-body text-body-md text-on-surface-variant">${proj.summary}</p>
+              <h3 class="font-headline text-title-lg text-on-surface">${escapeHtml(proj.title)}</h3>
+              <p class="font-body text-body-md text-on-surface-variant">${escapeHtml(proj.summary)}</p>
               <div class="flex flex-wrap gap-1.5 pt-1">
-                ${proj.tags.map(tag => `
-                  <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant font-label text-label-sm">${tag}</span>
+                ${(proj.tags || []).map(tag => `
+                  <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant font-label text-label-sm">${escapeHtml(tag)}</span>
                 `).join("")}
               </div>
             </div>
           </div>
-          <footer class="px-6 pb-6 pt-2 flex items-center gap-3">
-            <button type="button" data-project-id="${proj.id}" class="open-project-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-90 transition duration-state-change">
+          <footer class="px-6 pb-6 pt-2 flex items-center gap-2.5">
+            <button type="button" data-project-id="${escapeHtml(proj.id)}" class="open-project-btn inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-lg whitespace-nowrap hover:opacity-90 transition duration-state-change">
               <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
-              <span>عرض التفاصيل</span>
+              <span>التفاصيل</span>
             </button>
-            <a href="#contact" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:border-primary/40 transition duration-state-change">
+            <a href="#contact" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-md bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg whitespace-nowrap hover:border-primary/40 transition duration-state-change">
               <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
-              <span>اطلب مشروعاً مشابهاً</span>
+              <span>اطلب مشابهاً</span>
             </a>
           </footer>
         </article>
@@ -827,33 +956,34 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       document.querySelectorAll(".open-project-btn").forEach(btn => {
         btn.addEventListener("click", () => {
-          const proj = projectsData.find(p => p.id === btn.getAttribute("data-project-id"));
+          const proj = portfolioState.projects.find(p => p.id === btn.getAttribute("data-project-id"));
           if (!proj) return;
           document.getElementById("project-modal-title").textContent = proj.title;
           document.getElementById("project-modal-preview").innerHTML = createProjectPreviewGraphic(proj);
-          document.getElementById("project-modal-summary").textContent = `${proj.summary} ${proj.details}`;
-          document.getElementById("project-modal-tags").innerHTML = proj.tags
-            .map(t => `<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">${t}</span>`)
+          document.getElementById("project-modal-summary").textContent = `${proj.summary} ${proj.details || ""}`;
+          document.getElementById("project-modal-tags").innerHTML = (proj.tags || [])
+            .map(t => `<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">${escapeHtml(t)}</span>`)
             .join("");
           document.getElementById("project-modal").classList.remove("hidden");
+          analyticsTracker("view_project", { project_id: proj.id, project_title: proj.title });
         });
       });
     }
 
     function renderExperience() {
       const container = document.getElementById("experience-timeline");
-      container.innerHTML = experienceData.map(exp => `
+      container.innerHTML = portfolioState.experience.map(exp => `
         <article class="relative p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex flex-col gap-3">
           <span class="absolute -start-8 top-7 w-3.5 h-3.5 rounded-full bg-primary border-2 border-surface" aria-hidden="true"></span>
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
             <div>
-              <h3 class="font-headline text-title-lg text-on-surface">${exp.role}</h3>
-              <p class="font-label text-label-lg text-primary">${exp.org}</p>
+              <h3 class="font-headline text-title-lg text-on-surface">${escapeHtml(exp.role)}</h3>
+              <p class="font-label text-label-lg text-primary">${escapeHtml(exp.org)}</p>
             </div>
-            <span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant font-label text-label-sm self-start">${exp.period}</span>
+            <span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant font-label text-label-sm self-start">${escapeHtml(exp.period)}</span>
           </div>
           <ul class="flex flex-col gap-1.5 list-disc list-inside font-body text-body-md text-on-surface-variant">
-            ${exp.points.map(pt => `<li>${pt}</li>`).join("")}
+            ${(exp.points || []).map(pt => `<li>${escapeHtml(pt)}</li>`).join("")}
           </ul>
         </article>
       `).join("");
@@ -861,21 +991,69 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     function renderEducation() {
       const container = document.getElementById("education-grid");
-      container.innerHTML = educationData.map(edu => `
+      container.innerHTML = portfolioState.education.map(edu => `
         <article class="p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-start justify-between gap-4">
           <div class="flex items-start gap-4">
             <div class="w-11 h-11 rounded-md bg-primary-container/60 text-on-primary-container flex items-center justify-center shrink-0">
-              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">${edu.icon}</span>
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">${escapeHtml(edu.icon || "school")}</span>
             </div>
             <div class="flex flex-col gap-1">
-              <h3 class="font-headline text-title-md text-on-surface">${edu.title}</h3>
-              <p class="font-body text-body-md text-on-surface-variant">${edu.issuer}</p>
+              <h3 class="font-headline text-title-md text-on-surface">${escapeHtml(edu.title)}</h3>
+              <p class="font-body text-body-md text-on-surface-variant">${escapeHtml(edu.issuer)}</p>
             </div>
           </div>
-          <span class="px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label text-label-sm shrink-0">${edu.year}</span>
+          <span class="px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label text-label-sm shrink-0">${escapeHtml(edu.year)}</span>
         </article>
       `).join("");
     }
+
+    function renderAll() {
+      renderProfile();
+      renderSkills();
+      renderProjects();
+      renderExperience();
+      renderEducation();
+    }
+
+    function setSyncStatus(status, label) {
+      const dot = document.getElementById("firebase-status-dot");
+      const text = document.getElementById("firebase-status-text");
+      if (text) text.textContent = label;
+      if (!dot) return;
+      if (status === "connected") {
+        dot.className = "w-2 h-2 rounded-full bg-success";
+      } else if (status === "warning") {
+        dot.className = "w-2 h-2 rounded-full bg-primary";
+      } else {
+        dot.className = "w-2 h-2 rounded-full bg-outline";
+      }
+    }
+
+    window.PortfolioApp = {
+      getDefaultData: () => JSON.parse(JSON.stringify(defaultPortfolioData)),
+      applyRemoteData: (remoteData) => {
+        if (!remoteData || typeof remoteData !== "object") return;
+        if (remoteData.profile && typeof remoteData.profile === "object") {
+          portfolioState.profile = { ...defaultPortfolioData.profile, ...remoteData.profile };
+        }
+        if (Array.isArray(remoteData.skills) && remoteData.skills.length) {
+          portfolioState.skills = remoteData.skills;
+        }
+        if (Array.isArray(remoteData.projects) && remoteData.projects.length) {
+          portfolioState.projects = remoteData.projects;
+        }
+        if (Array.isArray(remoteData.experience) && remoteData.experience.length) {
+          portfolioState.experience = remoteData.experience;
+        }
+        if (Array.isArray(remoteData.education) && remoteData.education.length) {
+          portfolioState.education = remoteData.education;
+        }
+        renderAll();
+      },
+      setSyncStatus,
+      registerMessageSender: (fn) => { remoteMessageSender = fn; },
+      registerAnalyticsTracker: (fn) => { analyticsTracker = fn; }
+    };
 
     // =========================================================================
     // 3. التحكم في فيديو الدخلة والتفاعلات
@@ -905,6 +1083,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     soundBtn.addEventListener("click", () => {
       heroVideo.muted = !heroVideo.muted;
+      if (!heroVideo.muted) {
+        analyticsTracker("video_unmute", { section: "hero_intro" });
+      }
       if (heroVideo.paused) {
         heroVideo.play().catch(() => {});
       }
@@ -915,6 +1096,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     heroVideo.addEventListener("click", () => {
       if (heroVideo.muted) {
         heroVideo.muted = false;
+        analyticsTracker("video_unmute", { section: "hero_intro" });
         if (heroVideo.paused) heroVideo.play().catch(() => {});
       } else if (heroVideo.paused) {
         heroVideo.play().catch(() => {});
@@ -954,15 +1136,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       if (e.target === videoModal) closeVideoModal();
     });
 
-    // محاولة التشغيل التلقائي فور دخول الصفحة
     heroVideo.play().catch(() => {});
 
     // تبديل الوصف الوظيفي تلقائياً
-    let roleIndex = 0;
     setInterval(() => {
-      roleIndex = (roleIndex + 1) % roles.length;
+      const rolesArr = portfolioState.profile.roles || defaultPortfolioData.profile.roles;
+      roleIndex = (roleIndex + 1) % rolesArr.length;
       const roleEl = document.getElementById("dynamic-role");
-      if (roleEl) roleEl.textContent = roles[roleIndex];
+      if (roleEl) roleEl.textContent = rolesArr[roleIndex];
     }, 3600);
 
     // تصفية المشاريع
@@ -997,7 +1178,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     // نافذة السيرة الذاتية
     const cvModal = document.getElementById("cv-modal");
-    const openCvModal = () => cvModal.classList.remove("hidden");
+    const openCvModal = () => {
+      cvModal.classList.remove("hidden");
+      analyticsTracker("view_cv", { name: portfolioState.profile.name });
+    };
     const closeCvModal = () => cvModal.classList.add("hidden");
     ["open-cv-nav", "open-cv-hero", "open-cv-mobile"].forEach(id => {
       const btn = document.getElementById(id);
@@ -1009,10 +1193,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       if (e.target === cvModal) closeCvModal();
     });
     document.getElementById("copy-cv-email").addEventListener("click", () => {
+      const phone = portfolioState.profile.phone || "01020817473";
       if (navigator.clipboard) {
-        navigator.clipboard.writeText("abdullah.mohammed@dev.eg").catch(() => {});
+        navigator.clipboard.writeText(phone).catch(() => {});
       }
-      document.getElementById("copy-cv-label").textContent = "تم نسخ البريد بنجاح!";
+      document.getElementById("copy-cv-label").textContent = `تم نسخ الرقم: ${phone}`;
     });
 
     // نافذة تفاصيل المشروع
@@ -1024,31 +1209,295 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       if (e.target === projectModal) closeProjectModal();
     });
 
-    // التحقق من نموذج التواصل
-    document.getElementById("contact-form").addEventListener("submit", (e) => {
+    // إرسال نموذج التواصل وحفظه في Firebase
+    document.getElementById("contact-form").addEventListener("submit", async (e) => {
       e.preventDefault();
       const name = document.getElementById("contact-name").value.trim();
       const email = document.getElementById("contact-email").value.trim();
-      const msg = document.getElementById("contact-message").value.trim();
+      const message = document.getElementById("contact-message").value.trim();
       const feedback = document.getElementById("form-feedback");
+      const submitBtn = document.getElementById("contact-submit-btn");
+      const submitLabel = document.getElementById("contact-submit-label");
 
-      if (!name || !email.includes("@") || !msg) {
+      if (!name || !email.includes("@") || !message) {
         feedback.textContent = "يرجى كتابة الاسم، وبريد إلكتروني صحيح، وتفاصيل الرسالة.";
         feedback.className = "font-label text-label-sm text-error";
         return;
       }
-      feedback.textContent = "تم تجهيز رسالتك بنجاح — شكراً لتواصلك مع عبد الله!";
-      feedback.className = "font-label text-label-sm text-success";
-      e.target.reset();
+
+      if (!remoteMessageSender) {
+        feedback.textContent = "تعذر الاتصال بقاعدة البيانات حالياً — يمكنك التواصل مباشرة عبر واتساب أو الرقم 01020817473.";
+        feedback.className = "font-label text-label-sm text-error";
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitLabel.textContent = "جاري الإرسال...";
+      feedback.textContent = "جاري حفظ رسالتك في قاعدة البيانات...";
+      feedback.className = "font-label text-label-sm text-primary";
+
+      try {
+        await remoteMessageSender({ name, email, message });
+        feedback.textContent = "تم إرسال رسالتك وحفظها في Firebase بنجاح — شكراً لتواصلك مع عبد الله!";
+        feedback.className = "font-label text-label-sm text-success";
+        e.target.reset();
+        analyticsTracker("generate_lead", { method: "firestore_contact_form" });
+      } catch (err) {
+        console.error("Firebase message save error:", err);
+        const code = err && err.code ? err.code : "";
+        if (code === "permission-denied" || code === "failed-precondition") {
+          feedback.textContent = "قاعدة بيانات Firestore غير مفعّلة أو صلاحيات الكتابة مقيدة — تواصل عبر واتساب 01020817473.";
+        } else {
+          feedback.textContent = "تعذر حفظ الرسالة في Firebase حالياً — يمكنك التواصل عبر واتساب 01020817473.";
+        }
+        feedback.className = "font-label text-label-sm text-error";
+      } finally {
+        submitBtn.disabled = false;
+        submitLabel.textContent = "إرسال الرسالة";
+      }
     });
 
-    // التشغيل المبدئي
-    renderSkills();
-    renderProjects();
-    renderExperience();
-    renderEducation();
+    // التشغيل المبدئي الفوري
+    renderAll();
     updateSoundUI();
     updatePlayUI();
+    if (window.location.protocol === "file:") {
+      setSyncStatus("local", "وضع العرض المحلي");
+    }
+  </script>
+
+  <!-- 4. الربط الكامل مع Firebase (Firestore + Analytics) -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+    import { getAnalytics, isSupported as isAnalyticsSupported, logEvent } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-analytics.js";
+    import {
+      initializeFirestore,
+      doc,
+      getDoc,
+      setDoc,
+      onSnapshot,
+      collection,
+      addDoc,
+      serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyCWYi9BE1aRzz5nIwtRLBajenZUz4h1-Hc",
+      authDomain: "cvcv-bb8a7.firebaseapp.com",
+      projectId: "cvcv-bb8a7",
+      storageBucket: "cvcv-bb8a7.firebasestorage.app",
+      messagingSenderId: "318094195867",
+      appId: "1:318094195867:web:43e86e967e93ef1b72da3e",
+      measurementId: "G-ZBZCEGKBLX"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = initializeFirestore(app, { experimentalForceLongPolling: true });
+    const appBridge = window.PortfolioApp;
+    const REST_BASE = `https://firestore.googleapis.com/v1/projects/${firebaseConfig.projectId}/databases/(default)/documents`;
+
+    function withTimeout(promise, ms, code = "timeout") {
+      return Promise.race([
+        promise,
+        new Promise((_, reject) => setTimeout(() => {
+          const err = new Error("Firebase operation timed out");
+          err.code = code;
+          reject(err);
+        }, ms))
+      ]);
+    }
+
+    function toFirestoreValue(v) {
+      if (v === null || v === undefined) return { nullValue: null };
+      if (typeof v === "boolean") return { booleanValue: v };
+      if (typeof v === "number") return Number.isInteger(v) ? { integerValue: String(v) } : { doubleValue: v };
+      if (typeof v === "string") return { stringValue: v };
+      if (Array.isArray(v)) return { arrayValue: { values: v.map(toFirestoreValue) } };
+      if (typeof v === "object") return { mapValue: { fields: toFirestoreFields(v) } };
+      return { stringValue: String(v) };
+    }
+
+    function toFirestoreFields(obj) {
+      const fields = {};
+      for (const [k, v] of Object.entries(obj || {})) {
+        fields[k] = toFirestoreValue(v);
+      }
+      return fields;
+    }
+
+    function fromFirestoreValue(fv) {
+      if (!fv || typeof fv !== "object") return null;
+      if ("stringValue" in fv) return fv.stringValue;
+      if ("booleanValue" in fv) return fv.booleanValue;
+      if ("integerValue" in fv) return Number(fv.integerValue);
+      if ("doubleValue" in fv) return Number(fv.doubleValue);
+      if ("timestampValue" in fv) return fv.timestampValue;
+      if ("arrayValue" in fv) return (fv.arrayValue.values || []).map(fromFirestoreValue);
+      if ("mapValue" in fv) return fromFirestoreFields(fv.mapValue.fields || {});
+      return null;
+    }
+
+    function fromFirestoreFields(fields) {
+      const out = {};
+      for (const [k, v] of Object.entries(fields || {})) {
+        out[k] = fromFirestoreValue(v);
+      }
+      return out;
+    }
+
+    async function restFetch(path, options = {}) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 6000);
+      try {
+        const sep = path.includes("?") ? "&" : "?";
+        const res = await fetch(`${REST_BASE}/${path}${sep}key=${encodeURIComponent(firebaseConfig.apiKey)}`, {
+          ...options,
+          signal: controller.signal,
+          headers: { "Content-Type": "application/json", ...(options.headers || {}) }
+        });
+        const json = await res.json().catch(() => ({}));
+        if (!res.ok) {
+          const msg = json && json.error && json.error.message ? json.error.message : `HTTP ${res.status}`;
+          const statusStr = json && json.error && json.error.status ? json.error.status : "";
+          const err = new Error(msg);
+          if (res.status === 403 || statusStr === "PERMISSION_DENIED") {
+            err.code = "permission-denied";
+          } else if (res.status === 404 && /database.*does not exist/i.test(msg)) {
+            err.code = "failed-precondition";
+          } else if (res.status === 404) {
+            err.code = "not-found";
+          } else {
+            err.code = "unavailable";
+          }
+          throw err;
+        }
+        return json;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+
+    async function restSyncPortfolio() {
+      try {
+        const docJson = await restFetch("portfolio/main");
+        const data = fromFirestoreFields(docJson.fields || {});
+        appBridge.applyRemoteData(data);
+        appBridge.setSyncStatus("connected", "متصل ومحدّث عبر Firebase");
+      } catch (err) {
+        if (err && err.code === "not-found") {
+          const initialPayload = appBridge.getDefaultData();
+          const fields = toFirestoreFields(initialPayload);
+          fields.updatedAt = { timestampValue: new Date().toISOString() };
+          await restFetch("portfolio/main", {
+            method: "PATCH",
+            body: JSON.stringify({ fields })
+          });
+          appBridge.setSyncStatus("connected", "تم رفع ومزامنة البيانات مع Firebase");
+        } else {
+          throw err;
+        }
+      }
+    }
+
+    async function restAddMessage({ name, email, message }) {
+      const fields = toFirestoreFields({ name, email, message, source: "portfolio_web", status: "new" });
+      fields.createdAt = { timestampValue: new Date().toISOString() };
+      return restFetch("messages", {
+        method: "POST",
+        body: JSON.stringify({ fields })
+      });
+    }
+
+    // تهيئة Firebase Analytics بأمان
+    isAnalyticsSupported()
+      .then((supported) => {
+        if (!supported) return;
+        const analytics = getAnalytics(app);
+        appBridge.registerAnalyticsTracker((eventName, params = {}) => {
+          try {
+            logEvent(analytics, eventName, params);
+          } catch (_) {}
+        });
+        try {
+          logEvent(analytics, "page_view", { page_title: document.title });
+        } catch (_) {}
+      })
+      .catch(() => {});
+
+    // ربط نموذج التواصل بمجموعة messages في Firestore (مع مهلة ومسار REST بديل)
+    appBridge.registerMessageSender(async ({ name, email, message }) => {
+      try {
+        await withTimeout(
+          addDoc(collection(db, "messages"), {
+            name,
+            email,
+            message,
+            source: "portfolio_web",
+            status: "new",
+            createdAt: serverTimestamp()
+          }),
+          3500
+        );
+      } catch (sdkErr) {
+        if (sdkErr && (sdkErr.code === "permission-denied" || sdkErr.code === "failed-precondition")) {
+          throw sdkErr;
+        }
+        await restAddMessage({ name, email, message });
+      }
+    });
+
+    // مزامنة كل بيانات الموقع مع مستند portfolio/main في Firestore
+    const portfolioDocRef = doc(db, "portfolio", "main");
+
+    async function initPortfolioSync() {
+      try {
+        const snap = await withTimeout(getDoc(portfolioDocRef), 3500);
+        if (!snap.exists()) {
+          const initialPayload = appBridge.getDefaultData();
+          await withTimeout(
+            setDoc(portfolioDocRef, {
+              ...initialPayload,
+              updatedAt: serverTimestamp()
+            }),
+            3500
+          );
+          appBridge.setSyncStatus("connected", "تم رفع ومزامنة البيانات مع Firebase");
+        } else {
+          appBridge.applyRemoteData(snap.data());
+          appBridge.setSyncStatus("connected", "متصل ومحدّث عبر Firebase");
+        }
+
+        onSnapshot(
+          portfolioDocRef,
+          (liveSnap) => {
+            if (liveSnap.exists()) {
+              appBridge.applyRemoteData(liveSnap.data());
+              appBridge.setSyncStatus("connected", "متصل ومحدّث عبر Firebase");
+            }
+          },
+          () => {}
+        );
+      } catch (sdkErr) {
+        try {
+          if (sdkErr && (sdkErr.code === "permission-denied" || sdkErr.code === "failed-precondition")) {
+            throw sdkErr;
+          }
+          await restSyncPortfolio();
+        } catch (err) {
+          console.warn("Firebase sync notice:", err);
+          const code = err && err.code ? err.code : "";
+          if (code === "permission-denied") {
+            appBridge.setSyncStatus("warning", "يلزم فتح صلاحيات Firestore في لوحة Firebase");
+          } else if (code === "failed-precondition") {
+            appBridge.setSyncStatus("warning", "يلزم تفعيل Firestore Database من لوحة Firebase");
+          } else {
+            appBridge.setSyncStatus("local", "يعمل بالبيانات المحلية");
+          }
+        }
+      }
+    }
+
+    initPortfolioSync();
   </script>
 </body>
 </html>
