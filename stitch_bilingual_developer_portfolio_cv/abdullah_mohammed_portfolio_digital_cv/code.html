@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عبد الله محمد السيد — مطور ويب ومهتم بالذكاء الاصطناعي</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'sky-accent': '#38BDF8',
+        'indigo-accent': '#6366F1',
+        'midnight-navy': '#0B1120',
+        'midnight-slate': '#0F172A',
+        'slate-glass': '#1E293B',
+        'primary': '#38BDF8',
+        'on-primary': '#0B1120',
+        'primary-container': '#004C69',
+        'on-primary-container': '#E3F3FF',
+        'secondary': '#8083FF',
+        'on-secondary': '#07006C',
+        'secondary-container': '#2F2EBE',
+        'on-secondary-container': '#E1E0FF',
+        'surface': '#0B1120',
+        'surface-container-low': '#0F172A',
+        'surface-container': '#1E293B',
+        'surface-container-high': '#2A364B',
+        'on-surface': '#EEF0FF',
+        'on-surface-variant': '#A5ABBF',
+        'outline': '#71778A',
+        'outline-variant': '#2A3040',
+        'success': '#34D399',
+        'on-success': '#052E22',
+        'error': '#FF897D',
+        'on-error': '#410002',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Arabic"', 'Tahoma', 'Arial', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Arabic"', 'Tahoma', 'Arial', 'sans-serif'],
+        'title': ['"IBM Plex Sans Arabic"', 'Tahoma', 'Arial', 'sans-serif'],
+        'body': ['"IBM Plex Sans Arabic"', 'Tahoma', 'Arial', 'sans-serif'],
+        'label': ['"IBM Plex Sans Arabic"', 'Tahoma', 'Arial', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['46px', { lineHeight: '58px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '400ms',
+        'card-lift': '200ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-lift': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    body {
+      font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    .tech-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 80% 60% at 50% 15%, #000 40%, transparent 100%);
+    }
+
+    @keyframes heroEntrance {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-enter {
+      animation: heroEntrance 500ms cubic-bezier(0.2, 0, 0, 1) both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-enter {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary/30 selection:text-on-surface">
+  <div class="relative min-h-screen overflow-x-clip">
+    <!-- خلفية الشبكة التقنية والإضاءة الهادئة -->
+    <div class="pointer-events-none fixed inset-0 tech-grid-bg" aria-hidden="true"></div>
+    <div class="pointer-events-none fixed -top-40 left-1/2 -translate-x-1/2 w-[720px] h-[420px] rounded-full bg-sky-accent/10 blur-3xl" aria-hidden="true"></div>
+    <div class="pointer-events-none fixed top-1/3 -start-40 w-[480px] h-[480px] rounded-full bg-indigo-accent/10 blur-3xl" aria-hidden="true"></div>
+
+    <!-- 1. شريط التنقل العلوي -->
+    <header class="sticky top-0 z-40 w-full border-b border-outline-variant/60 bg-surface/85 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between gap-4">
+        <a href="#hero" class="inline-flex items-center gap-3 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-md px-1">
+          <span class="w-9 h-9 rounded-md bg-primary-container text-on-primary-container border border-primary/30 flex items-center justify-center font-headline text-label-lg font-bold">ع.م</span>
+          <span class="hidden sm:inline font-headline text-title-md text-on-surface">عبد الله محمد السيد</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6" aria-label="التنقل الرئيسي">
+          <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change">نبذة عني</a>
+          <a href="#skills" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change">المهارات</a>
+          <a href="#projects" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change">المشاريع</a>
+          <a href="#experience" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change">الخبرات</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change">تواصل معي</a>
+        </nav>
+
+        <div class="flex items-center gap-2.5">
+          <!-- زر عرض السيرة الذاتية -->
+          <button id="open-cv-nav" type="button" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-90 active:scale-95 transition duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+            <span>السيرة الذاتية</span>
+          </button>
+
+          <!-- زر القائمة للهاتف -->
+          <button id="mobile-menu-btn" type="button" aria-label="فتح القائمة" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container/70 text-on-surface border border-outline-variant hover:bg-surface-container-high hover:text-primary transition duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- قائمة الهاتف -->
+      <div id="mobile-drawer" class="hidden lg:hidden border-t border-outline-variant/60 bg-surface-container-low/95 backdrop-blur-md px-6 py-4">
+        <div class="flex flex-col gap-3">
+          <a href="#about" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary">نبذة عني</a>
+          <a href="#skills" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary">المهارات</a>
+          <a href="#projects" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary">المشاريع</a>
+          <a href="#experience" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary">الخبرات</a>
+          <a href="#contact" class="mobile-nav-link py-2 font-label text-label-lg text-on-surface-variant hover:text-primary">تواصل معي</a>
+          <button id="open-cv-mobile" type="button" class="mt-2 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-primary text-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+            <span>السيرة الذاتية</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="relative z-10 max-w-6xl mx-auto px-6 py-10 sm:py-12 flex flex-col gap-20">
+      <!-- 2. الدخلة (المقدمة الرئيسية + الفيديو الترحيبي) -->
+      <section id="hero" class="hero-enter pt-2 pb-4 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- الفيديو التعريفي أول ما يظهر في الدخلة -->
+        <div class="lg:col-span-5 lg:order-2 flex justify-center lg:justify-end">
+          <div class="w-full max-w-[340px] relative p-2.5 rounded-xl bg-surface-container/70 backdrop-blur-md border border-primary/35 shadow-2xl">
+            <div class="pointer-events-none absolute -inset-4 rounded-xl bg-sky-accent/15 blur-2xl -z-10" aria-hidden="true"></div>
+
+            <!-- إطار الفيديو بدون حواف سوداء -->
+            <div class="relative aspect-[3/4] w-full rounded-lg overflow-hidden bg-surface-container-low border border-outline-variant/50 group">
+              <video
+                id="hero-intro-video"
+                class="w-full h-full object-cover object-center scale-[1.06] cursor-pointer"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="auto"
+                aria-label="فيديو تعريفي لعبد الله محمد السيد"
+              >
+                <source src="assets/intro.mp4" type="video/mp4">
+              </video>
+
+              <!-- تدرج خفيف أسفل الفيديو لوضوح أزرار التحكم -->
+              <div class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-midnight-navy/90 via-midnight-navy/40 to-transparent" aria-hidden="true"></div>
+
+              <!-- شارة تعريفية أعلى الفيديو -->
+              <div class="absolute top-3 start-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-midnight-navy/75 backdrop-blur-md border border-primary/30 text-on-surface font-label text-label-sm">
+                <span class="w-2 h-2 rounded-full bg-success animate-pulse" aria-hidden="true"></span>
+                <span>20 سنة</span>
+              </div>
+
+              <!-- أزرار تشغيل الصوت والإيقاف والتكبير -->
+              <div class="absolute inset-x-3 bottom-3 flex items-center justify-between gap-2">
+                <button
+                  id="video-sound-btn"
+                  type="button"
+                  aria-label="تشغيل الصوت"
+                  class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-primary text-on-primary font-label text-label-sm font-semibold shadow-md hover:opacity-95 active:scale-95 transition duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-on-surface"
+                >
+                  <span id="video-sound-icon" class="material-symbols-outlined text-base" aria-hidden="true">volume_off</span>
+                  <span id="video-sound-label">تشغيل الصوت</span>
+                </button>
+
+                <div class="flex items-center gap-1.5">
+                  <button
+                    id="video-play-btn"
+                    type="button"
+                    aria-label="إيقاف مؤقت"
+                    class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-midnight-navy/80 backdrop-blur-md text-on-surface border border-outline-variant/70 hover:border-primary/60 hover:text-primary transition duration-state-change"
+                  >
+                    <span id="video-play-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">pause</span>
+                  </button>
+                  <button
+                    id="video-expand-btn"
+                    type="button"
+                    aria-label="عرض الفيديو بحجم أكبر"
+                    class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-midnight-navy/80 backdrop-blur-md text-on-surface border border-outline-variant/70 hover:border-primary/60 hover:text-primary transition duration-state-change"
+                  >
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_full</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- شريط البيانات السفلية أسفل الفيديو -->
+            <div class="mt-3 px-3 py-2 rounded-md bg-surface-container-low/90 border border-outline-variant/60 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">location_on</span>
+                <span class="font-label text-label-sm text-on-surface">مصر</span>
+              </div>
+              <span class="font-label text-label-sm text-on-surface-variant">مطور ويب وذكاء اصطناعي</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- النص الرئيسي والتعريف في الدخلة -->
+        <div class="lg:col-span-7 lg:order-1 flex flex-col items-start gap-6">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span role="status" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary-container/70 text-on-primary-container border border-primary/30 font-label text-label-sm">
+              <span class="w-2 h-2 rounded-full bg-success" aria-hidden="true"></span>
+              <span>متاح للمشاريع والتعاون التقني</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/80 text-on-surface border border-outline-variant font-label text-label-sm">
+              <span class="material-symbols-outlined text-primary text-body-md" aria-hidden="true">badge</span>
+              <span>السن: 20 سنة</span>
+            </span>
+          </div>
+
+          <div class="flex flex-col gap-3">
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              عبد الله محمد السيد
+            </h1>
+            <div class="flex items-center gap-2 font-label text-title-md text-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">terminal</span>
+              <span id="dynamic-role">مطور ويب ومهتم بمجال الذكاء الاصطناعي</span>
+            </div>
+          </div>
+
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+            أنا عبد الله محمد السيد، مطور ويب ومهتم بمجال الذكاء الاصطناعي، أسعى إلى تطوير مهاراتي التقنية وبناء حلول رقمية مبتكرة تساعد الأفراد والشركات على تحقيق أهدافهم.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="#projects" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-90 active:scale-95 transition duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span>استكشف المشاريع</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </a>
+
+            <button id="open-cv-hero" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-surface-container/70 text-on-surface border border-outline-variant font-label text-label-lg hover:bg-surface-container-high hover:border-primary/40 transition duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">description</span>
+              <span>عرض السيرة الذاتية</span>
+            </button>
+          </div>
+
+          <!-- أزرار التواصل السريع -->
+          <div class="flex flex-wrap items-center gap-2.5 pt-2">
+            <a href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+              <span>واتساب</span>
+            </a>
+            <a href="mailto:abdullah.mohammed@dev.eg" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">mail</span>
+              <span>البريد الإلكتروني</span>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">work</span>
+              <span>لينكدإن</span>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container/70 border border-outline-variant/70 text-on-surface-variant hover:text-primary hover:border-primary/40 font-label text-label-sm transition duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">code</span>
+              <span>جيت هب</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. نبذة عني -->
+      <section id="about" class="flex flex-col gap-8">
+        <div class="flex flex-col gap-2">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">نبذة عني</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+            الرؤية المهنية والشغف بتطوير المواقع والأنظمة الإلكترونية والذكاء الاصطناعي.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <article class="lg:col-span-7 p-6 sm:p-8 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex flex-col justify-between gap-6">
+            <div class="flex flex-col gap-4">
+              <div class="inline-flex items-center gap-2 text-primary">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">psychology</span>
+                <h3 class="font-headline text-title-lg text-on-surface">من أنا وما الذي أسعى إليه</h3>
+              </div>
+              <p class="font-body text-body-lg text-on-surface text-pretty">
+                أنا عبد الله محمد السيد، مطور ويب ومهتم بمجال الذكاء الاصطناعي، أسعى إلى تطوير مهاراتي التقنية وبناء حلول رقمية مبتكرة تساعد الأفراد والشركات على تحقيق أهدافهم.
+              </p>
+              <p class="font-body text-body-lg text-on-surface-variant text-pretty">
+                أهتم بتصميم وتطوير مواقع الويب، وإنشاء الأنظمة الإلكترونية، واستخدام أدوات الذكاء الاصطناعي في تطوير المشاريع وتحسين تجربة المستخدم.
+              </p>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty border-s-2 border-primary/60 ps-4">
+                أطمح إلى اكتساب المزيد من الخبرات والمشاركة في مشاريع تقنية احترافية.
+              </p>
+            </div>
+          </article>
+
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+            <article class="p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary">20 سنة</span>
+                <span class="font-label text-label-lg text-on-surface-variant">العمر وشغف التطوير المستمر</span>
+              </div>
+              <div class="w-12 h-12 rounded-lg bg-primary-container/60 text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">person</span>
+              </div>
+            </article>
+
+            <article class="p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-headline-lg-mobile md:text-headline-lg text-secondary">الويب والذكاء</span>
+                <span class="font-label text-label-lg text-on-surface-variant">مواقع، أنظمة إلكترونية، وتجربة مستخدم</span>
+              </div>
+              <div class="w-12 h-12 rounded-lg bg-secondary-container/60 text-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">memory</span>
+              </div>
+            </article>
+
+            <article class="sm:col-span-2 lg:col-span-1 p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <span class="font-headline text-title-lg text-on-surface">مصر — عمل عن بُعد</span>
+                <span class="font-label text-label-lg text-on-surface-variant">جاهز للمشاركة في المشاريع الاحترافية</span>
+              </div>
+              <div class="w-12 h-12 rounded-lg bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">public</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. المهارات التقنية -->
+      <section id="skills" class="flex flex-col gap-8">
+        <div class="flex flex-col gap-2">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">المهارات التقنية</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+            المجالات والمهارات التي أعمل على تطبيقها وتطويرها باستمرار في مشاريع الويب والأنظمة والذكاء الاصطناعي.
+          </p>
+        </div>
+
+        <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch"></div>
+      </section>
+
+      <!-- 5. معرض المشاريع -->
+      <section id="projects" class="flex flex-col gap-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">معرض المشاريع</h2>
+            <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+              نماذج لمواقع ويب وأنظمة إلكترونية وحلول مدعومة بأدوات الذكاء الاصطناعي.
+            </p>
+          </div>
+
+          <!-- أزرار تصفية المشاريع -->
+          <div role="tablist" aria-label="تصنيفات المشاريع" class="inline-flex flex-wrap items-center gap-1 p-1.5 rounded-lg bg-surface-container/70 border border-outline-variant/60 self-start">
+            <button role="tab" data-filter="all" aria-selected="true" class="project-tab px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-lg transition duration-state-change">الكل</button>
+            <button role="tab" data-filter="web" aria-selected="false" class="project-tab px-4 py-2 rounded-md text-on-surface-variant hover:text-on-surface font-label text-label-lg transition duration-state-change">مواقع وأنظمة</button>
+            <button role="tab" data-filter="ai" aria-selected="false" class="project-tab px-4 py-2 rounded-md text-on-surface-variant hover:text-on-surface font-label text-label-lg transition duration-state-change">ذكاء اصطناعي</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch"></div>
+      </section>
+
+      <!-- 6. الخبرات والمسار العملي -->
+      <section id="experience" class="flex flex-col gap-8">
+        <div class="flex flex-col gap-2">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">الخبرات والطموح المهني</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+            محطات التطوير العملي وبناء الحلول الرقمية مع تطلع مستمر للمشاريع التقنية الاحترافية.
+          </p>
+        </div>
+
+        <div id="experience-timeline" class="relative flex flex-col gap-6 border-s-2 border-outline-variant/70 ps-6 ms-3"></div>
+      </section>
+
+      <!-- 7. التعليم والتطوير الذاتي -->
+      <section id="education" class="flex flex-col gap-8">
+        <div class="flex flex-col gap-2">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">التعليم والتعلم المستمر</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+            تطوير مستمر للمهارات التقنية في الويب والأنظمة الإلكترونية وأدوات الذكاء الاصطناعي.
+          </p>
+        </div>
+
+        <div id="education-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch"></div>
+      </section>
+
+      <!-- 8. تواصل معي -->
+      <section id="contact" class="flex flex-col gap-8 pb-8">
+        <div class="flex flex-col gap-2">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">تواصل معي</h2>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose">
+            متاح للتعاون في بناء مواقع الويب، الأنظمة الإلكترونية، والمشاريع التقنية الاحترافية.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- بطاقات التواصل المباشر -->
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <a href="https://wa.me/201000000000" target="_blank" rel="noopener noreferrer" class="p-5 rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center gap-4 hover:bg-surface-container-high/80 hover:border-primary/50 transition duration-state-change ease-state-change">
+              <div class="w-11 h-11 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-headline text-title-md text-on-surface">محادثة واتساب مباشرة</h3>
+                <p class="font-body text-body-md text-on-surface-variant" dir="ltr">+20 100 000 0000</p>
+              </div>
+            </a>
+
+            <a href="mailto:abdullah.mohammed@dev.eg" class="p-5 rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center gap-4 hover:bg-surface-container-high/80 hover:border-primary/50 transition duration-state-change ease-state-change">
+              <div class="w-11 h-11 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-headline text-title-md text-on-surface">إرسال بريد إلكتروني</h3>
+                <p class="font-body text-body-md text-on-surface-variant" dir="ltr">abdullah.mohammed@dev.eg</p>
+              </div>
+            </a>
+
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="p-5 rounded-lg bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-center gap-4 hover:bg-surface-container-high/80 hover:border-primary/50 transition duration-state-change ease-state-change">
+              <div class="w-11 h-11 rounded-md bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">work</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-headline text-title-md text-on-surface">الملف المهني على لينكدإن</h3>
+                <p class="font-body text-body-md text-on-surface-variant">عبد الله محمد السيد</p>
+              </div>
+            </a>
+          </div>
+
+          <!-- نموذج التواصل -->
+          <form id="contact-form" novalidate class="lg:col-span-7 p-6 sm:p-8 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex flex-col gap-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="flex flex-col gap-1.5">
+                <label for="contact-name" class="font-label text-label-lg text-on-surface">الاسم الكامل</label>
+                <input id="contact-name" type="text" required class="w-full px-4 py-2.5 rounded-md bg-surface-container-low border border-outline-variant text-on-surface placeholder-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary" placeholder="مثال: أحمد محمود">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label for="contact-email" class="font-label text-label-lg text-on-surface">البريد الإلكتروني</label>
+                <input id="contact-email" type="email" required class="w-full px-4 py-2.5 rounded-md bg-surface-container-low border border-outline-variant text-on-surface placeholder-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary" placeholder="بريدك الإلكتروني للتواصل">
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="contact-message" class="font-label text-label-lg text-on-surface">تفاصيل المشروع أو الرسالة</label>
+              <textarea id="contact-message" rows="4" required class="w-full px-4 py-2.5 rounded-md bg-surface-container-low border border-outline-variant text-on-surface placeholder-on-surface-variant focus:border-primary focus:ring-1 focus:ring-primary" placeholder="اكتب فكرة الموقع أو النظام الإلكتروني المطلوب أو تفاصيل التعاون..."></textarea>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <p id="form-feedback" class="font-label text-label-sm text-on-surface-variant" role="status"></p>
+              <button type="submit" class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-90 active:scale-95 transition duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                <span>إرسال الرسالة</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- تذييل الصفحة -->
+    <footer class="relative z-10 border-t border-outline-variant/60 bg-surface-container-low/70 backdrop-blur-md">
+      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-md bg-primary-container text-on-primary-container flex items-center justify-center font-headline text-label-lg font-bold">ع.م</span>
+          <span class="font-body text-body-md text-on-surface-variant">© 2026 عبد الله محمد السيد — جميع الحقوق محفوظة.</span>
+        </div>
+        <a href="#hero" class="inline-flex items-center gap-1.5 font-label text-label-lg text-on-surface-variant hover:text-primary transition duration-state-change">
+          <span>العودة للأعلى</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_upward</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- نافذة عرض السيرة الذاتية الرقمية -->
+  <div id="cv-modal" class="hidden fixed inset-0 z-50 bg-surface/80 backdrop-blur-md p-4 sm:p-6 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title">
+    <div class="w-full max-w-2xl rounded-xl bg-surface-container border border-outline-variant p-6 sm:p-8 flex flex-col gap-6 shadow-2xl max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-4 border-b border-outline-variant/60 pb-4">
+        <div class="flex flex-col gap-1">
+          <h3 id="cv-modal-title" class="font-headline text-headline-md text-on-surface">السيرة الذاتية الرقمية — عبد الله محمد السيد</h3>
+          <p class="font-body text-body-md text-on-surface-variant">مطور ويب ومهتم بالذكاء الاصطناعي • السن: 20 سنة • مصر</p>
+        </div>
+        <button id="close-cv-modal" type="button" aria-label="إغلاق النافذة" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:text-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-4 font-body text-body-md text-on-surface-variant">
+        <p class="text-on-surface">
+          أنا عبد الله محمد السيد، مطور ويب ومهتم بمجال الذكاء الاصطناعي، أسعى إلى تطوير مهاراتي التقنية وبناء حلول رقمية مبتكرة تساعد الأفراد والشركات على تحقيق أهدافهم.
+        </p>
+        <p>
+          أهتم بتصميم وتطوير مواقع الويب، وإنشاء الأنظمة الإلكترونية، واستخدام أدوات الذكاء الاصطناعي في تطوير المشاريع وتحسين تجربة المستخدم، وأطمح إلى اكتساب المزيد من الخبرات والمشاركة في مشاريع تقنية احترافية.
+        </p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant/60">
+            <h4 class="font-headline text-title-md text-on-surface mb-1">المجالات الأساسية</h4>
+            <p class="text-label-sm text-on-surface-variant">تصميم وتطوير مواقع الويب، إنشاء الأنظمة الإلكترونية، توظيف أدوات الذكاء الاصطناعي، تحسين تجربة المستخدم</p>
+          </div>
+          <div class="p-4 rounded-lg bg-surface-container-low border border-outline-variant/60">
+            <h4 class="font-headline text-title-md text-on-surface mb-1">البيانات الأساسية</h4>
+            <p class="text-label-sm text-on-surface-variant">العمر: 20 سنة • اللغة: العربية (اللغة الأم) • الإقامة: مصر</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-end gap-3 pt-2 border-t border-outline-variant/60">
+        <button id="copy-cv-email" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary/40 font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+          <span id="copy-cv-label">نسخ بيانات التواصل</span>
+        </button>
+        <button id="close-cv-done" type="button" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-90">
+          <span>إغلاق</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة عرض الفيديو بالحجم الكامل -->
+  <div id="video-modal" class="hidden fixed inset-0 z-50 bg-midnight-navy/90 backdrop-blur-md p-4 sm:p-6 flex items-center justify-center" role="dialog" aria-modal="true" aria-label="عرض الفيديو التعريفي">
+    <div class="relative w-full max-w-sm rounded-xl bg-surface-container border border-primary/40 p-3 shadow-2xl flex flex-col gap-3">
+      <div class="flex items-center justify-between px-1">
+        <span class="font-headline text-title-md text-on-surface">عبد الله محمد السيد — الدخلة التعريفية</span>
+        <button id="close-video-modal" type="button" aria-label="إغلاق الفيديو" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:text-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="aspect-[3/4] w-full rounded-lg overflow-hidden bg-surface-container-low">
+        <video id="modal-intro-video" class="w-full h-full object-cover object-center scale-[1.06]" controls playsinline loop>
+          <source src="assets/intro.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة معاينة تفاصيل المشروع -->
+  <div id="project-modal" class="hidden fixed inset-0 z-50 bg-surface/80 backdrop-blur-md p-4 sm:p-6 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <div class="w-full max-w-lg rounded-xl bg-surface-container border border-outline-variant p-6 flex flex-col gap-5 shadow-2xl">
+      <div class="flex items-start justify-between gap-4 border-b border-outline-variant/60 pb-3">
+        <h3 id="project-modal-title" class="font-headline text-title-lg text-on-surface">تفاصيل المشروع</h3>
+        <button id="close-project-modal" type="button" aria-label="إغلاق تفاصيل المشروع" class="inline-flex items-center justify-center w-9 h-9 rounded-md bg-surface-container-high text-on-surface border border-outline-variant hover:text-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="project-modal-preview" class="rounded-lg overflow-hidden border border-outline-variant/60"></div>
+      <p id="project-modal-summary" class="font-body text-body-md text-on-surface-variant"></p>
+      <div id="project-modal-tags" class="flex flex-wrap gap-2"></div>
+      <div class="flex justify-end pt-2 border-t border-outline-variant/60">
+        <button id="close-project-done" type="button" class="px-5 py-2 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-90">حسناً</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. البيانات الكاملة باللغة العربية
+    // =========================================================================
+    const roles = [
+      "مطور ويب ومهتم بمجال الذكاء الاصطناعي",
+      "مصمم ومطور مواقع الويب والأنظمة الإلكترونية",
+      "توظيف أدوات الذكاء الاصطناعي لتحسين تجربة المستخدم"
+    ];
+
+    const skillsData = [
+      {
+        icon: "web",
+        title: "تصميم وتطوير مواقع الويب",
+        level: "مجال رئيسي",
+        items: ["تصميم الواجهات الحديثة", "مواقع متجاوبة لكل الشاشات", "تحسين تجربة المستخدم", "سرعة الأداء والتفاعل", "دعم العربية الكامل"]
+      },
+      {
+        icon: "dns",
+        title: "إنشاء الأنظمة الإلكترونية",
+        level: "متقدم",
+        items: ["لوحات التحكم الإدارية", "إدارة البيانات والطلبات", "أنظمة الشركات والأفراد", "الربط البرمجي والخوادم", "تنظيم قواعد البيانات"]
+      },
+      {
+        icon: "smart_toy",
+        title: "الذكاء الاصطناعي في المشاريع",
+        level: "اهتمام وتخصص",
+        items: ["أدوات الذكاء الاصطناعي", "المساعدات الذكية للمواقع", "أتمتة المهام الرقمية", "تحسين رحلة المستخدم", "توليد وتحليل المحتوى"]
+      },
+      {
+        icon: "build",
+        title: "منهجية العمل وجودة التنفيذ",
+        level: "أسلوب العمل",
+        items: ["كود نظيف وقابل للتطوير", "حل المشكلات البرمجية", "اختبار الواجهات والتوافق", "الالتزام بمواعيد التسليم", "التعلم المستمر"]
+      }
+    ];
+
+    const projectsData = [
+      {
+        id: "ai-analytics",
+        category: "ai",
+        accent: "#38BDF8",
+        secondary: "#6366F1",
+        badge: "ذكاء اصطناعي",
+        icon: "insights",
+        title: "منصة التحليلات الذكية للأعمال",
+        summary: "لوحة تحكم إلكترونية تستعين بأدوات الذكاء الاصطناعي لتحليل البيانات وعرض التقارير الفورية بوضوح لتسهيل قرارات الشركات.",
+        details: "نظام ويب تفاعلي يجمع مؤشرات الأداء اليومية في واجهة هادئة، مع تلخيص ذكي للنتائج وتنبيهات فورية لتحسين كفاءة التشغيل.",
+        tags: ["لوحة تحكم", "ذكاء اصطناعي", "تجربة مستخدم"]
+      },
+      {
+        id: "web-system",
+        category: "web",
+        accent: "#34D399",
+        secondary: "#38BDF8",
+        badge: "أنظمة إلكترونية",
+        icon: "dashboard_customize",
+        title: "نظام إلكتروني متكامل لإدارة الخدمات",
+        summary: "منصة ويب عربية بالكامل لإدارة الطلبات والعملاء والفواتير الإلكترونية بتصميم منظم يساعد الشركات والأفراد على متابعة أعمالهم.",
+        details: "تم تصميم النظام ليجمع بين سهولة الاستخدام وسرعة الوصول للمعلومات مع دعم متكامل للأجهزة المكتبية والهواتف.",
+        tags: ["نظام إلكتروني", "تطوير ويب", "إدارة أعمال"]
+      },
+      {
+        id: "ux-assistant",
+        category: "ai",
+        accent: "#8083FF",
+        secondary: "#38BDF8",
+        badge: "مواقع وذكاء",
+        icon: "auto_awesome",
+        title: "مساعد تجربة المستخدم الذكي للمواقع",
+        summary: "أداة مساعدة تعتمد على الذكاء الاصطناعي للرد السريع على زوار المواقع وتوجيههم للخدمات المناسبة وتحسين تجربة الاستخدام.",
+        details: "يساعد هذا الحل أصحاب المواقع والمتاجر على تقليل وقت انتظار العملاء وتقديم تجربة تفاعلية ذكية على مدار الساعة.",
+        tags: ["تجربة المستخدم", "أدوات ذكية", "مواقع ويب"]
+      }
+    ];
+
+    const experienceData = [
+      {
+        role: "مطور مواقع ويب وأنظمة إلكترونية",
+        org: "مشاريع مستقلة وحلول رقمية • مصر",
+        period: "2024 — الحاضر",
+        points: [
+          "تصميم وتطوير مواقع ويب عصرية وأنظمة إلكترونية تساعد الأفراد والشركات على تحقيق أهدافهم الرقمية.",
+          "استخدام أدوات الذكاء الاصطناعي في تطوير المشاريع، تسريع الإنجاز، وتحسين تجربة المستخدم."
+        ]
+      },
+      {
+        role: "تطبيقات عملية وبناء المهارات التقنية",
+        org: "تطوير ذاتي ومشاريع تدريبية",
+        period: "2023 — 2024",
+        points: [
+          "العمل على مشاريع تطبيقية لتصميم الواجهات التفاعلية وتنظيم هيكلة الأنظمة الإلكترونية.",
+          "متابعة أحدث أدوات الذكاء الاصطناعي وتوظيفها بشكل عملي داخل مشاريع الويب."
+        ]
+      }
+    ];
+
+    const educationData = [
+      {
+        icon: "school",
+        title: "دراسة وتخصص في علوم الحاسب والتقنية",
+        issuer: "مصر • السن 20 سنة",
+        year: "مستمر"
+      },
+      {
+        icon: "code_blocks",
+        title: "تطوير مواقع الويب وبناء الأنظمة الإلكترونية",
+        issuer: "تدريب عملي ومشاريع تطبيقية",
+        year: "2024 — 2026"
+      },
+      {
+        icon: "psychology",
+        title: "توظيف أدوات الذكاء الاصطناعي وتحسين تجربة المستخدم",
+        issuer: "تعلم مستمر وتطبيق عملي",
+        year: "2025 — 2026"
+      },
+      {
+        icon: "rocket_launch",
+        title: "الهدف القادم: مشاريع تقنية احترافية",
+        issuer: "العمل ضمن فرق تطوير وتقديم حلول مبتكرة",
+        year: "الطموح"
+      }
+    ];
+
+    // =========================================================================
+    // 2. رسم البطاقات والأقسام
+    // =========================================================================
+    function createProjectPreviewGraphic(proj) {
+      return `
+        <div class="relative h-44 w-full overflow-hidden border-b border-outline-variant/60 bg-surface-container-low p-4 flex flex-col justify-between">
+          <div class="pointer-events-none absolute -top-10 -start-10 w-36 h-36 rounded-full blur-2xl opacity-30" style="background:${proj.accent}"></div>
+          <div class="pointer-events-none absolute -bottom-10 -end-10 w-32 h-32 rounded-full blur-2xl opacity-25" style="background:${proj.secondary}"></div>
+          <div class="relative z-10 flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-full bg-surface-container/90 border border-outline-variant text-on-surface font-label text-label-sm">${proj.badge}</span>
+            <div class="flex items-center gap-1.5" aria-hidden="true">
+              <span class="w-2.5 h-2.5 rounded-full bg-outline-variant"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-outline-variant"></span>
+              <span class="w-2.5 h-2.5 rounded-full" style="background:${proj.accent}"></span>
+            </div>
+          </div>
+          <div class="relative z-10 rounded-lg bg-surface-container/75 border border-outline-variant/70 p-3 flex items-center gap-3 backdrop-blur-sm">
+            <div class="w-11 h-11 rounded-md flex items-center justify-center shrink-0 border border-primary/30 bg-primary-container/60 text-on-primary-container">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">${proj.icon}</span>
+            </div>
+            <div class="flex-1 flex flex-col gap-1.5">
+              <div class="h-2.5 w-3/4 rounded-full bg-on-surface/20"></div>
+              <div class="h-2 w-1/2 rounded-full" style="background:${proj.accent}; opacity:0.65"></div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSkills() {
+      const container = document.getElementById("skills-grid");
+      container.innerHTML = skillsData.map(skill => `
+        <article class="p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex flex-col gap-4">
+          <header class="flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-md bg-primary-container/60 text-on-primary-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">${skill.icon}</span>
+              </div>
+              <h3 class="font-headline text-title-lg text-on-surface">${skill.title}</h3>
+            </div>
+            <span class="px-2.5 py-1 rounded-full bg-surface-container-high text-primary border border-primary/20 font-label text-label-sm shrink-0">${skill.level}</span>
+          </header>
+          <div class="flex flex-wrap gap-2">
+            ${skill.items.map(item => `
+              <span class="px-3 py-1 rounded-full bg-surface-container-high/80 text-on-surface border border-outline-variant font-label text-label-sm">${item}</span>
+            `).join("")}
+          </div>
+        </article>
+      `).join("");
+    }
+
+    let activeProjectFilter = "all";
+
+    function renderProjects() {
+      const container = document.getElementById("projects-grid");
+      const filtered = activeProjectFilter === "all"
+        ? projectsData
+        : projectsData.filter(p => p.category === activeProjectFilter);
+
+      container.innerHTML = filtered.map(proj => `
+        <article class="rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 overflow-hidden flex flex-col justify-between transition duration-card-lift ease-card-lift hover:-translate-y-1 hover:border-primary/40">
+          <div class="flex flex-col">
+            ${createProjectPreviewGraphic(proj)}
+            <div class="p-6 flex flex-col gap-3">
+              <h3 class="font-headline text-title-lg text-on-surface">${proj.title}</h3>
+              <p class="font-body text-body-md text-on-surface-variant">${proj.summary}</p>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                ${proj.tags.map(tag => `
+                  <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant font-label text-label-sm">${tag}</span>
+                `).join("")}
+              </div>
+            </div>
+          </div>
+          <footer class="px-6 pb-6 pt-2 flex items-center gap-3">
+            <button type="button" data-project-id="${proj.id}" class="open-project-btn inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-90 transition duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">visibility</span>
+              <span>عرض التفاصيل</span>
+            </button>
+            <a href="#contact" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-lg hover:border-primary/40 transition duration-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">chat</span>
+              <span>اطلب مشروعاً مشابهاً</span>
+            </a>
+          </footer>
+        </article>
+      `).join("");
+
+      document.querySelectorAll(".open-project-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const proj = projectsData.find(p => p.id === btn.getAttribute("data-project-id"));
+          if (!proj) return;
+          document.getElementById("project-modal-title").textContent = proj.title;
+          document.getElementById("project-modal-preview").innerHTML = createProjectPreviewGraphic(proj);
+          document.getElementById("project-modal-summary").textContent = `${proj.summary} ${proj.details}`;
+          document.getElementById("project-modal-tags").innerHTML = proj.tags
+            .map(t => `<span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-label text-label-sm">${t}</span>`)
+            .join("");
+          document.getElementById("project-modal").classList.remove("hidden");
+        });
+      });
+    }
+
+    function renderExperience() {
+      const container = document.getElementById("experience-timeline");
+      container.innerHTML = experienceData.map(exp => `
+        <article class="relative p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex flex-col gap-3">
+          <span class="absolute -start-8 top-7 w-3.5 h-3.5 rounded-full bg-primary border-2 border-surface" aria-hidden="true"></span>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="font-headline text-title-lg text-on-surface">${exp.role}</h3>
+              <p class="font-label text-label-lg text-primary">${exp.org}</p>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant font-label text-label-sm self-start">${exp.period}</span>
+          </div>
+          <ul class="flex flex-col gap-1.5 list-disc list-inside font-body text-body-md text-on-surface-variant">
+            ${exp.points.map(pt => `<li>${pt}</li>`).join("")}
+          </ul>
+        </article>
+      `).join("");
+    }
+
+    function renderEducation() {
+      const container = document.getElementById("education-grid");
+      container.innerHTML = educationData.map(edu => `
+        <article class="p-6 rounded-xl bg-surface-container/60 backdrop-blur-md border border-outline-variant/60 flex items-start justify-between gap-4">
+          <div class="flex items-start gap-4">
+            <div class="w-11 h-11 rounded-md bg-primary-container/60 text-on-primary-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">${edu.icon}</span>
+            </div>
+            <div class="flex flex-col gap-1">
+              <h3 class="font-headline text-title-md text-on-surface">${edu.title}</h3>
+              <p class="font-body text-body-md text-on-surface-variant">${edu.issuer}</p>
+            </div>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label text-label-sm shrink-0">${edu.year}</span>
+        </article>
+      `).join("");
+    }
+
+    // =========================================================================
+    // 3. التحكم في فيديو الدخلة والتفاعلات
+    // =========================================================================
+    const heroVideo = document.getElementById("hero-intro-video");
+    const soundBtn = document.getElementById("video-sound-btn");
+    const soundIcon = document.getElementById("video-sound-icon");
+    const soundLabel = document.getElementById("video-sound-label");
+    const playBtn = document.getElementById("video-play-btn");
+    const playIcon = document.getElementById("video-play-icon");
+    const expandBtn = document.getElementById("video-expand-btn");
+    const videoModal = document.getElementById("video-modal");
+    const modalVideo = document.getElementById("modal-intro-video");
+
+    function updateSoundUI() {
+      const muted = heroVideo.muted;
+      soundIcon.textContent = muted ? "volume_off" : "volume_up";
+      soundLabel.textContent = muted ? "تشغيل الصوت" : "كتم الصوت";
+      soundBtn.setAttribute("aria-label", muted ? "تشغيل الصوت" : "كتم الصوت");
+    }
+
+    function updatePlayUI() {
+      const paused = heroVideo.paused;
+      playIcon.textContent = paused ? "play_arrow" : "pause";
+      playBtn.setAttribute("aria-label", paused ? "تشغيل الفيديو" : "إيقاف مؤقت");
+    }
+
+    soundBtn.addEventListener("click", () => {
+      heroVideo.muted = !heroVideo.muted;
+      if (heroVideo.paused) {
+        heroVideo.play().catch(() => {});
+      }
+      updateSoundUI();
+      updatePlayUI();
+    });
+
+    heroVideo.addEventListener("click", () => {
+      if (heroVideo.muted) {
+        heroVideo.muted = false;
+        if (heroVideo.paused) heroVideo.play().catch(() => {});
+      } else if (heroVideo.paused) {
+        heroVideo.play().catch(() => {});
+      } else {
+        heroVideo.pause();
+      }
+      updateSoundUI();
+      updatePlayUI();
+    });
+
+    playBtn.addEventListener("click", () => {
+      if (heroVideo.paused) {
+        heroVideo.play().catch(() => {});
+      } else {
+        heroVideo.pause();
+      }
+      updatePlayUI();
+    });
+
+    expandBtn.addEventListener("click", () => {
+      heroVideo.pause();
+      updatePlayUI();
+      videoModal.classList.remove("hidden");
+      modalVideo.currentTime = heroVideo.currentTime || 0;
+      modalVideo.muted = false;
+      modalVideo.play().catch(() => {});
+    });
+
+    const closeVideoModal = () => {
+      videoModal.classList.add("hidden");
+      modalVideo.pause();
+      heroVideo.play().catch(() => {});
+      updatePlayUI();
+    };
+    document.getElementById("close-video-modal").addEventListener("click", closeVideoModal);
+    videoModal.addEventListener("click", (e) => {
+      if (e.target === videoModal) closeVideoModal();
+    });
+
+    // محاولة التشغيل التلقائي فور دخول الصفحة
+    heroVideo.play().catch(() => {});
+
+    // تبديل الوصف الوظيفي تلقائياً
+    let roleIndex = 0;
+    setInterval(() => {
+      roleIndex = (roleIndex + 1) % roles.length;
+      const roleEl = document.getElementById("dynamic-role");
+      if (roleEl) roleEl.textContent = roles[roleIndex];
+    }, 3600);
+
+    // تصفية المشاريع
+    document.querySelectorAll(".project-tab").forEach(tab => {
+      tab.addEventListener("click", () => {
+        activeProjectFilter = tab.getAttribute("data-filter");
+        document.querySelectorAll(".project-tab").forEach(btn => {
+          const selected = btn === tab;
+          btn.setAttribute("aria-selected", selected ? "true" : "false");
+          btn.className = selected
+            ? "project-tab px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-lg transition duration-state-change"
+            : "project-tab px-4 py-2 rounded-md text-on-surface-variant hover:text-on-surface font-label text-label-lg transition duration-state-change";
+        });
+        renderProjects();
+      });
+    });
+
+    // قائمة الهاتف
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileDrawer = document.getElementById("mobile-drawer");
+    mobileMenuBtn.addEventListener("click", () => {
+      const isOpen = !mobileDrawer.classList.contains("hidden");
+      mobileDrawer.classList.toggle("hidden", isOpen);
+      mobileMenuBtn.setAttribute("aria-expanded", String(!isOpen));
+    });
+    document.querySelectorAll(".mobile-nav-link").forEach(link => {
+      link.addEventListener("click", () => {
+        mobileDrawer.classList.add("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    // نافذة السيرة الذاتية
+    const cvModal = document.getElementById("cv-modal");
+    const openCvModal = () => cvModal.classList.remove("hidden");
+    const closeCvModal = () => cvModal.classList.add("hidden");
+    ["open-cv-nav", "open-cv-hero", "open-cv-mobile"].forEach(id => {
+      const btn = document.getElementById(id);
+      if (btn) btn.addEventListener("click", openCvModal);
+    });
+    document.getElementById("close-cv-modal").addEventListener("click", closeCvModal);
+    document.getElementById("close-cv-done").addEventListener("click", closeCvModal);
+    cvModal.addEventListener("click", (e) => {
+      if (e.target === cvModal) closeCvModal();
+    });
+    document.getElementById("copy-cv-email").addEventListener("click", () => {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText("abdullah.mohammed@dev.eg").catch(() => {});
+      }
+      document.getElementById("copy-cv-label").textContent = "تم نسخ البريد بنجاح!";
+    });
+
+    // نافذة تفاصيل المشروع
+    const projectModal = document.getElementById("project-modal");
+    const closeProjectModal = () => projectModal.classList.add("hidden");
+    document.getElementById("close-project-modal").addEventListener("click", closeProjectModal);
+    document.getElementById("close-project-done").addEventListener("click", closeProjectModal);
+    projectModal.addEventListener("click", (e) => {
+      if (e.target === projectModal) closeProjectModal();
+    });
+
+    // التحقق من نموذج التواصل
+    document.getElementById("contact-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("contact-name").value.trim();
+      const email = document.getElementById("contact-email").value.trim();
+      const msg = document.getElementById("contact-message").value.trim();
+      const feedback = document.getElementById("form-feedback");
+
+      if (!name || !email.includes("@") || !msg) {
+        feedback.textContent = "يرجى كتابة الاسم، وبريد إلكتروني صحيح، وتفاصيل الرسالة.";
+        feedback.className = "font-label text-label-sm text-error";
+        return;
+      }
+      feedback.textContent = "تم تجهيز رسالتك بنجاح — شكراً لتواصلك مع عبد الله!";
+      feedback.className = "font-label text-label-sm text-success";
+      e.target.reset();
+    });
+
+    // التشغيل المبدئي
+    renderSkills();
+    renderProjects();
+    renderExperience();
+    renderEducation();
+    updateSoundUI();
+    updatePlayUI();
+  </script>
+</body>
+</html>
